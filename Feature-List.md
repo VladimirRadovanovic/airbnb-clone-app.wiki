@@ -17,21 +17,21 @@ EarthBnB, an Airbnb clone, is a website that mimics the functionality of the web
 * All spots have locations associated with them.
 * All users, including the users who are not logged in, can explore spots. 
 
-## 3. Reviews
+## 4. Reviews
 * Logged in user can leave reviews for spots.
 * Logged in user can edit the reviews they left.
 * Logged in user can delete the reviews they left.
 * All users, including the users who are not logged in, can see the reviews. 
 
-## 4. Bookings
+## 5. Bookings
 * Logged in user can book a spot.
 * Logged in user can cancel their booking.
 * Logged in user can navigate to a page that will display the bookings made by the said user.
 
-## 5. Search
+## 6. Search
 * All users can search for spots by location.
 
-## 6. Bonus Features
+## 7. Bonus Features
 * Google Maps integration.
 * AWS S3 for image uploads.
 
