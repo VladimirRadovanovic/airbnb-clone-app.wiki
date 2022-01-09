@@ -11,13 +11,13 @@
 |------------------|--------------|---------------------------------| 
 | id               | integer      | not null, primary key           |    
 | hostId           | integer      | not null, references Users      |        
-| name             | varchar(100) | not null                        |
+| title            | varchar(150) | not null                        |
 | description      | varchar(500) | not null                        |
 | price            | decimal      | not null                        |   
-| address          | varchar(100) | not null                        |
+| address          | varchar(150) | not null                        |
 | city             | varchar(100) | not null                        |  
 | state            | varchar(50)  |                                 |
-| zipCode          | varchar(20)  | not null                        |
+| zipCode          | varchar(25)  | not null                        |
 | country          | varchar(100) | not null                        | 
 | bedrooms         | integer      | not null                        |
 | bathrooms        | integer      | not null                        |        
