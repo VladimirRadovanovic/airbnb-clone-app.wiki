@@ -16,9 +16,11 @@
 | price            | decimal      | not null                        |   
 | address          | varchar(100) | not null                        |
 | city             | varchar(100) | not null                        |  
-| state            | varchar(50)  | not null                        |
+| state            | varchar(50)  |                                 |
 | zipCode          | varchar(20)  | not null                        |
 | country          | varchar(100) | not null                        | 
+| bedrooms         | integer      | not null                        |
+| bathrooms        | integer      | not null                        |        
 | lat              | decimal      |                                 |
 | lng              | decimal      |                                 |  
 
