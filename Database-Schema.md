@@ -4,6 +4,7 @@
 | id             | integer     | not null, primary key |    
 | userName       | varchar(30) | not null, unique      |        
 | email          | varchar(256)| not null, unique      |
+| profileImgUrl  | varchar     |                       |
 | hashedPassword | varchar     | not null              | 
 
 ## Spots
