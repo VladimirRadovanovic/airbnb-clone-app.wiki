@@ -48,5 +48,5 @@
 |----------------|-------------|-----------------------------| 
 | id             | integer     | not null, primary key       |    
 | spotId         | integer     | not null, references Spots  |
-| url            | varchar     | not null                    | 
+| imageUrl       | varchar     |                             | 
   
